@@ -1,0 +1,329 @@
+/* general styling */
+
+/***************** General style (Start)**********************/
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+html,
+body {
+  min-height: 100vh;
+}
+
+body {
+  font-size: 1.6rem;
+  margin: 0 0 0 10rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  /* gap: 5rem; */
+  column-gap: 6rem;
+  grid-template-rows: max-content;
+  justify-content: space-between;
+  font-family: "Josefin Sans", sans-serif;
+  background: url("/base-apparel-coming-soon-master/images/bg-pattern-desktop.svg")
+    no-repeat;
+  max-width: 100%;
+  position: relative;
+  /* overflow: hidden; */
+}
+
+img {
+  max-width: 100%;
+  min-height: 100%;
+}
+
+form {
+  background-color: inherit;
+  max-width: 100%;
+  position: relative;
+}
+
+picture {
+  display: flex;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+/***************** General style end**********************/
+
+/*Each elements*/
+/************** Each elemenent***************/
+/* .hero-description-section {
+  display: flex;
+  flex-direction: column;
+  gap: 7rem;
+} */
+
+.logo-header {
+  align-self: center;
+  margin-bottom: 2rem;
+}
+
+.information-div {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-heading {
+  font-size: 4rem;
+  text-transform: uppercase;
+  color: hsl(0, 6%, 24%);
+  max-width: 70%;
+  line-height: 1.1;
+  letter-spacing: 1rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.hero-heading-were {
+  display: block;
+  text-transform: uppercase;
+  color: hsl(0, 36%, 70%);
+  font-weight: 300;
+}
+
+.hero-paragraph {
+  line-height: 1.3;
+  color: hsl(0, 36%, 70%);
+  font-size: 1.5rem;
+  margin-bottom: 3rem;
+  font-weight: 500;
+}
+
+[name="UserEmail"] {
+  padding: 0.9rem 3rem;
+  border: 1px solid hsl(0, 36%, 70%);
+  display: block;
+  border-radius: 10rem;
+  min-width: 100%;
+}
+
+[name="UserEmail"]::placeholder {
+  color: hsl(0, 36%, 70%);
+  padding: 0;
+  margin-left: 0;
+}
+
+[name="UserEmail"]:focus {
+  outline: none;
+}
+
+.submit-button {
+  /* background-color: black; */
+  position: absolute;
+  top: 0rem;
+  right: 0;
+  padding: 0.5rem 2.5rem 0.6rem;
+  border-radius: 100px;
+  background: linear-gradient(to right, hsl(0, 80%, 86%), hsl(0, 74%, 74%));
+  cursor: pointer;
+  border: none;
+  box-shadow: 5px 2px 10px hsla(0, 74%, 74%, 0.723);
+}
+
+.hero-image {
+  max-width: 91%;
+  margin-left: auto;
+}
+
+/*****************************/
+
+/* Responsive design */
+/*****************************/
+
+/* width of 966 */
+
+@media (max-width: 60.375em) {
+  html {
+    font-size: 56.25%;
+  }
+
+  .hero-heading {
+    font-size: 3.6rem;
+  }
+
+  .hero-paragraph {
+    font-size: 1.7rem;
+  }
+}
+/*  width of 906 */
+
+@media (max-width: 56.625em) {
+  body {
+    column-gap: 4rem;
+  }
+}
+
+/* width of 845 */
+
+@media (max-width: 52.8125em) {
+  body {
+    gap: 1.9rem;
+    grid-template-columns: 1.1fr 1fr;
+  }
+}
+
+/* width of 792 */
+
+@media (max-width: 49.5em) {
+  html {
+    font-size: 50%;
+  }
+  body {
+    gap: 1.9rem;
+    grid-template-columns: 1.3fr 1.2fr;
+  }
+
+  .hero-heading {
+    font-size: 5rem;
+    margin-bottom: 3rem;
+  }
+
+  .hero-paragraph {
+    line-height: 1.5;
+    font-size: 2rem;
+  }
+
+  .hero-image {
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+/* width of 688px */
+
+@media (max-width: 43.0625em) {
+  html {
+    font-size: 37.5%;
+  }
+
+  .hero-heading {
+    font-size: 6rem;
+    margin-bottom: 4rem;
+  }
+
+  .hero-paragraph {
+    font-size: 2.8rem;
+  }
+}
+
+/* width of 600 */
+@media (max-width: 37.5em) {
+  /* All container elements */
+  body {
+    grid-template-columns: repeat(1, 1fr);
+    margin: 0;
+    margin-inline: 6rem;
+    gap: 3rem;
+    margin-bottom: 10rem;
+  }
+
+  .logo-header {
+    grid-column: 1 / -1;
+    margin: 3rem 0 3rem 1rem;
+  }
+
+  .picture-element {
+    grid-column: 1;
+    grid-row: 2;
+    margin-bottom: 5rem;
+  }
+
+  /* .announcement-div {
+  } */
+
+  .input-element {
+    min-height: 10vh;
+  }
+
+  [name="UserEmail"]::placeholder {
+    color: hsl(0, 36%, 70%);
+    padding: 0;
+    margin-left: 0;
+    font-size: 3rem;
+  }
+
+  [name="UserEmail"]:focus {
+    outline: none;
+  }
+
+  .submit-button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 100px;
+    background: linear-gradient(to right, hsl(0, 80%, 86%), hsl(0, 74%, 74%));
+    cursor: pointer;
+    border: none;
+    box-shadow: 5px 2px 10px hsla(0, 74%, 74%, 0.723);
+    padding: 2rem 5rem 1.6rem;
+    min-width: 20%;
+    min-height: 100%;
+  }
+  .hero-heading {
+    font-size: 9rem;
+  }
+
+  .hero-paragraph {
+    font-size: 3.5rem;
+  }
+
+  .hero-image {
+    border-radius: 2px;
+  }
+}
+
+@media (max-width: 23.75em) {
+  body {
+    margin-inline: 0;
+  }
+
+  .hero-description-section {
+    margin-inline: 3rem;
+  }
+
+  .announcement-div {
+    display: flex;
+    flex-flow: column;
+    gap: 3rem;
+    /* align-items: center; */
+  }
+
+  .hero-heading {
+    margin: 0;
+    /* display: flex; */
+    flex-direction: column;
+    max-width: 100%;
+    text-align: center;
+    font-size: 8rem;
+  }
+
+
+  .hero-paragraph {
+    text-align: center;
+    font-size: 2.5rem;
+    color: hsl(0, 36%, 70%);
+    font-weight: 700 ;
+  }
+
+  [name="UserEmail"]::placeholder {
+    color: hsl(0, 36%, 70%, 0.5);
+    padding: 0;
+    margin-left: 0;
+    font-size: 2.7rem;
+  }
+
+  .hero-image {
+    margin: 0;
+    min-width: 100%;
+  }
+}
+/*****************************/
