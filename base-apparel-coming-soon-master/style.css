@@ -19,18 +19,24 @@ body {
 
 body {
   font-size: 1.6rem;
-  margin: 0 0 0 10rem;
+  margin: 0 0 0 11rem;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  /* gap: 5rem; */
-  column-gap: 6rem;
+  column-gap: 4rem;
+  max-width: 100%;
+  position: relative;
   grid-template-rows: max-content;
   justify-content: space-between;
   font-family: "Josefin Sans", sans-serif;
-  background: url("/base-apparel-coming-soon-master/images/bg-pattern-desktop.svg")
-    no-repeat;
-  max-width: 100%;
-  position: relative;
+  /* overflow: hidden; */
+
+  background:
+    url("/base-apparel-coming-soon-master/images/bg-pattern-desktop.svg"),
+    url(/base-apparel-coming-soon-master/images/bg-pattern-desktop.svg);
+  background-repeat: no-repeat, no-repeat;
+  background-size: 80% 100%;
+  background-position: left;
+  /* background-position: 50% ; */
   /* overflow: hidden; */
 }
 
@@ -63,7 +69,7 @@ picture {
 
 .logo-header {
   align-self: center;
-  margin-bottom: 2rem;
+  margin-bottom: 5rem;
 }
 
 .information-div {
@@ -72,7 +78,7 @@ picture {
 }
 
 .hero-heading {
-  font-size: 4rem;
+  font-size: 5rem;
   text-transform: uppercase;
   color: hsl(0, 6%, 24%);
   max-width: 70%;
@@ -97,35 +103,52 @@ picture {
   font-weight: 500;
 }
 
-[name="UserEmail"] {
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 80%;
+}
+
+[name="userEmail"] {
   padding: 0.9rem 3rem;
   border: 1px solid hsl(0, 36%, 70%);
   display: block;
   border-radius: 10rem;
   min-width: 100%;
+  margin-bottom: 2rem;
+  /* min-height: inherit; */
 }
 
-[name="UserEmail"]::placeholder {
+[name="userEmail"]::placeholder {
   color: hsl(0, 36%, 70%);
   padding: 0;
   margin-left: 0;
 }
 
-[name="UserEmail"]:focus {
+[name="userEmail"]:focus {
   outline: none;
 }
 
 .submit-button {
-  /* background-color: black; */
   position: absolute;
   top: 0rem;
+  z-index: 20;
   right: 0;
-  padding: 0.5rem 2.5rem 0.6rem;
+  padding: 0.5rem 2.5rem 0.8rem;
   border-radius: 100px;
   background: linear-gradient(to right, hsl(0, 80%, 86%), hsl(0, 74%, 74%));
   cursor: pointer;
   border: none;
   box-shadow: 5px 2px 10px hsla(0, 74%, 74%, 0.723);
+}
+
+.submit-button:focus {
+  outline: none;
+}
+
+.submit-button:active {
+  background: hsl(0, 80%, 86%, 0.8);
 }
 
 .hero-image {
@@ -134,9 +157,55 @@ picture {
 }
 
 /*****************************/
+/* form Validation style */
+
+.form-message {
+  color: hsl(0, 93%, 68%, 0.8);
+  font-size: 1.2rem;
+  font-weight: 500;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.error-icon {
+  position: absolute;
+  right: 8rem;
+  bottom: 1rem;
+  /* top: 0; */
+  max-width: 5%;
+  max-height: 5%;
+  object-fit: contain;
+  display: block;
+  opacity: 0;
+  transition: 0.05s all;
+  visibility: hidden;
+}
+
+.errors {
+  visibility: visible;
+  opacity: 1;
+}
+
+.form-message-valid {
+  color: green
+}
+
+.valid {
+  border: 2px solid rgb(62, 154, 62);
+}
+
+.invalid {
+  border: 2px solid orangered;
+}
+
+/******************************/
+
+/*****************************/
 
 /* Responsive design */
 /*****************************/
+
+/* width of 1400px */
 
 /* width of 966 */
 
@@ -240,10 +309,6 @@ picture {
   /* .announcement-div {
   } */
 
-  .input-element {
-    min-height: 10vh;
-  }
-
   [name="UserEmail"]::placeholder {
     color: hsl(0, 36%, 70%);
     padding: 0;
@@ -306,12 +371,11 @@ picture {
     font-size: 8rem;
   }
 
-
   .hero-paragraph {
     text-align: center;
     font-size: 2.5rem;
     color: hsl(0, 36%, 70%);
-    font-weight: 700 ;
+    font-weight: 700;
   }
 
   [name="UserEmail"]::placeholder {

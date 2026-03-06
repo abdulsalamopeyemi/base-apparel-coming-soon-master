@@ -10,8 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
       rel="stylesheet"
     />
-
-    <link rel="stylesheet" href="/base-apparel-coming-soon-master/style.css">
+    <link rel="stylesheet" href="/base-apparel-coming-soon-master/style.css" />
     <link
       rel="icon"
       href="/base-apparel-coming-soon-master/images/favicon-32x32.png"
@@ -27,10 +26,10 @@
         class="product-logo"
       />
     </header>
-    <section class="hero-description-section">
+    <aside class="hero-description-section">
       <div class="announcement-div" role="Text Container">
         <h1 class="hero-heading">
-          <span class="hero-heading-were">We're</span> <span>coming soon</span> 
+          <span class="hero-heading-were">We're</span> <span>coming soon</span>
         </h1>
         <p class="hero-paragraph">
           Hello fellow shoppers! We're currently building our new fashion store.
@@ -38,22 +37,29 @@
           launch deals.
         </p>
 
-        <form action="">
-          <input
+        <form action="" id="login-form" method="get">
+          <div class="input-container">
+            <input
             type="email"
-            name="UserEmail"
+            name="userEmail"
             placeholder="Email Address"
             class="input-element"
-          />
-          <button type="submit" class="submit-button">
-            <img
+            id="user-email"
+            />
+            <img src="/base-apparel-coming-soon-master/images/icon-error.svg" alt="error" class="error-icon" id="username-error">
+            <button type="submit" class="submit-button" id="submit-btn">
+              <img
               src="/base-apparel-coming-soon-master/images/icon-arrow.svg"
               alt="arrow image"
-            />
-          </button>
+              />
+            </button>
+          </div>
         </form>
+
+
+        <p class="form-message">Please provide a valid email</p>
       </div>
-    </section>
+    </aside>
 
     <picture class="picture-element">
       <source
@@ -73,6 +79,7 @@
       />
     </picture>
 
+    <script src="/script.js"></script>
     <!-- <footer>
       <p class="attribution">
         Challenge by
